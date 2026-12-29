@@ -12,14 +12,14 @@ jobs:
     env:
       RUSTFLAGS: -D warnings
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
       - run: rustup update stable && rustup default stable
       - run: cargo test
       - run: cargo run -- who Project::new
   freestanding:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
       - run: rustup update stable && rustup default stable
       - run: rustup target add x86_64-unknown-none aarch64-unknown-none-softfloat
       - run: cargo check --lib --target x86_64-unknown-none

@@ -51,8 +51,7 @@ cargo install --path .
 
 | System | State |
 |---|---|
-| macOS | used and tested |
-| Linux, Windows | the code compiles for both; not run yet |
+| macOS, Linux, Windows | the tests run on all three at every change |
 | [K-ernel](https://github.com/KekkoTech-Softwares/K-ernel) | the library compiles for it; the command waits for programs to be able to open files |
 
 ### How far to trust it
@@ -90,8 +89,7 @@ linker script che ci stanno intorno.
 Il progetto è la cartella con `.git` che contiene quella corrente; `-C DIR` ne sceglie
 un'altra. Si installa con `cargo install --path .` e richiede Rust 1.88 o successivo.
 
-**Sistemi.** macOS: usato e provato. Linux e Windows: il codice compila per entrambi,
-non è ancora stato eseguito. K-ernel: la libreria compila; il comando aspetta che i
+**Sistemi.** macOS, Linux e Windows: i test girano su tutti e tre a ogni modifica. K-ernel: la libreria compila; il comando aspetta che i
 programmi possano aprire file.
 
 **Quanto fidarsi.** Riconosce il codice dalla forma, non è un compilatore. Una riga con
@@ -101,3 +99,17 @@ degli usi viene trovato. È stato messo a punto su quello stesso progetto, e per
 altri linguaggi ci sono test ma non questa misura: altrove è lecito aspettarsi meno.
 
 **Licenza:** [GPL-2.0-only](LICENSE).
+
+---
+
+## References · Riferimenti
+
+- [Project page](https://softwares.kekkotech.com/open-source/ktdt/) · Pagina del progetto
+- [K-ernel](https://github.com/KekkoTech-Softwares/K-ernel): the kernel ktdt was born for,
+  and is measured on · il kernel per cui è nato, e su cui è misurato
+- [rust-analyzer](https://rust-analyzer.github.io): what its answers are compared with ·
+  il termine di paragone delle sue risposte
+- [SCIP](https://github.com/scip-code/scip): the format of the index that the comparison reads ·
+  il formato dell'indice letto dal confronto
+
+Copyright &copy; 2026 KekkoTech Softwares.
