@@ -1,0 +1,10 @@
+[package]
+name = "ktdt"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.88"
+license = "GPL-2.0-only"
+description = "KekkoTech Dependency Tracer: which file, and which function, uses what"
+
+# No dependencies: the library also has to build where there is only `alloc`.
+[dependencies]
