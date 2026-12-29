@@ -39,13 +39,15 @@ kernel/elf.rs
 
 The project is the folder with `.git` around the current one; `-C DIR` picks another.
 
-### Build
+### Install
 
 It takes [Rust](https://rustup.rs) 1.88 or later.
 
 ```
-cargo install --path .
+cargo install kts-arianna
 ```
+
+The command is `ari`. From the source: `cargo install --path .`
 
 ### Systems
 
@@ -100,7 +102,7 @@ linker script che ci stanno intorno.
 | `ari list` | ogni uso, uno per riga, separato da tabulazioni, per altri strumenti |
 
 Il progetto è la cartella con `.git` che contiene quella corrente; `-C DIR` ne sceglie
-un'altra. Si installa con `cargo install --path .` e richiede Rust 1.88 o successivo.
+un'altra. Si installa con `cargo install kts-arianna` e richiede Rust 1.88 o successivo.
 
 **Sistemi.** macOS, Linux e Windows: i test girano su tutti e tre a ogni modifica. K-ernel: la libreria compila; il comando aspetta che i
 programmi possano aprire file.
@@ -131,6 +133,7 @@ la usano, e da lì a quelle che usano loro.
 ## References · Riferimenti
 
 - [Project page](https://softwares.kekkotech.com/open-source/arianna/) · Pagina del progetto
+- [kts-arianna](https://crates.io/crates/kts-arianna) on crates.io · su crates.io
 - [K-ernel](https://github.com/KekkoTech-Softwares/K-ernel): the kernel Arianna was born for,
   and is measured on · il kernel per cui è nato, e su cui è misurato
 - [rust-analyzer](https://rust-analyzer.github.io): what its answers are compared with ·

@@ -1,5 +1,13 @@
 # Usage
 
+## Install
+
+```
+cargo install kts-arianna
+```
+
+It takes [Rust](https://rustup.rs) 1.88 or later. The command is `ari`.
+
 ## Names
 
 A name is the last part, or more of it: `pause`, `syscall::pause`,
