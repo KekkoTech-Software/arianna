@@ -3,10 +3,6 @@
 **KekkoTech Dependency Tracer**: which file, and which function, uses what.
 Quale file, e quale funzione, usa cosa.
 
-The command is `ari`. The name is from the thread that Ariadne gave to Theseus, to find
-his way in the labyrinth. · Il comando è `ari`. Il nome viene dal filo che Arianna diede
-a Teseo, per orientarsi nel labirinto.
-
 **[English](#english) · [Italiano](#italiano)**
 
 ---
@@ -67,6 +63,19 @@ right, and 94.8% of the uses are found. It was tuned on that same project, and t
 languages have tests but no such measure: expect less elsewhere.
 [How it works](wiki/How-it-works.md) says what it does not see.
 
+### Why "Arianna"
+
+Arianna is the Italian name of Ariadne. In the Greek myth Theseus enters the labyrinth to
+face the Minotaur, and finds the way out by following the thread that she gave him.
+
+A large project is a labyrinth too, and this is the thread: from a function to those that
+use it, and from there to those that use them.
+
+- **Arianna** is the project.
+- **`ari`** is the command, short because it is typed often. It is not `arianna` because
+  KDE already has a program with that name, an e-book reader.
+- **`kts-arianna`** is the package: `kts` stands for KekkoTech Softwares.
+
 ### License
 
 [GPL-2.0-only](LICENSE). The [wiki](wiki/Home.md) is the place to start for contributing.
@@ -101,6 +110,19 @@ programmi possano aprire file.
 K-ernel contro rust-analyzer, il 99,1% di ciò che non è segnato è giusto, e il 94,8%
 degli usi viene trovato. È stato messo a punto su quello stesso progetto, e per gli
 altri linguaggi ci sono test ma non questa misura: altrove è lecito aspettarsi meno.
+
+### Perché "Arianna"
+
+Nel mito greco Teseo entra nel labirinto per affrontare il Minotauro, e ritrova l'uscita
+seguendo il filo che gli ha dato Arianna.
+
+Anche un progetto grande è un labirinto, e questo è il filo: da una funzione a quelle che
+la usano, e da lì a quelle che usano loro.
+
+- **Arianna** è il progetto.
+- **`ari`** è il comando, corto perché si scrive spesso. Non è `arianna` perché KDE ha già
+  un programma con quel nome, un lettore di ebook.
+- **`kts-arianna`** è il pacchetto: `kts` sta per KekkoTech Softwares.
 
 **Licenza:** [GPL-2.0-only](LICENSE).
 
