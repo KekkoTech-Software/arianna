@@ -2,7 +2,7 @@
 # SPDX-License-Identifier: GPL-2.0-only
 # Copyright (c) 2026 KekkoTech Softwares
 #
-# compare.py — how right ktdt is, taking xref (that is, rust-analyzer) for the truth.
+# compare.py — how right Arianna is, taking xref (that is, rust-analyzer) for the truth.
 #
 #     ktdt list > a; xref list > b; tools/compare.py a b PROJECT
 import re
@@ -25,7 +25,7 @@ def read(path):
 
 
 a, b = read(ours), read(theirs)
-# ktdt does not look for fields and variants: only for the names it defines somewhere.
+# Arianna does not look for fields and variants: only for the names it defines somewhere.
 known = {(k[2], k[3]) for k in a}
 kinds = set()
 for file in {k[3] for k in b}:

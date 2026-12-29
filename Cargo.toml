@@ -1,10 +1,15 @@
 [package]
-name = "ktdt"
+name = "arianna"
 version = "0.1.0"
 edition = "2024"
 rust-version = "1.88"
 license = "GPL-2.0-only"
 description = "KekkoTech Dependency Tracer: which file, and which function, uses what"
+
+# KDE has a program called arianna: the command has another name.
+[[bin]]
+name = "ktdt"
+path = "src/main.rs"
 
 # No dependencies: the library also has to build where there is only `alloc`.
 [dependencies]

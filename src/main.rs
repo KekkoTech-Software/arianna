@@ -3,14 +3,14 @@
 //
 // main.rs — the command, for systems with files: Windows, Linux, macOS.
 
-use ktdt::{Project, is_read};
+use arianna::{Project, is_read};
 use std::io::Write;
 use std::path::{Path, PathBuf};
 use std::process::ExitCode;
 use std::{env, fs};
 
 const USAGE: &str = "\
-ktdt - KekkoTech Dependency Tracer
+Arianna - KekkoTech Dependency Tracer
 
 usage: ktdt [-C DIR] files [FILE]   what each file (or this one) uses, and who uses it
        ktdt [-C DIR] who NAME       where NAME is defined, and who uses it

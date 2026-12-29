@@ -3,7 +3,7 @@
 //
 // languages.rs — a small project for each language, and what has to be found in it.
 
-use ktdt::Project;
+use arianna::Project;
 
 #[track_caller]
 fn who(project: &Project, name: &str, expected: &str) {

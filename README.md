@@ -1,7 +1,11 @@
-# ktdt
+# Arianna
 
 **KekkoTech Dependency Tracer**: which file, and which function, uses what.
 Quale file, e quale funzione, usa cosa.
+
+The command is `ktdt`. The name is from the thread that Ariadne gave to Theseus, to find
+his way in the labyrinth. · Il comando è `ktdt`. Il nome viene dal filo che Arianna diede
+a Teseo, per orientarsi nel labirinto.
 
 **[English](#english) · [Italiano](#italiano)**
 
@@ -104,8 +108,8 @@ altri linguaggi ci sono test ma non questa misura: altrove è lecito aspettarsi 
 
 ## References · Riferimenti
 
-- [Project page](https://softwares.kekkotech.com/open-source/ktdt/) · Pagina del progetto
-- [K-ernel](https://github.com/KekkoTech-Softwares/K-ernel): the kernel ktdt was born for,
+- [Project page](https://softwares.kekkotech.com/open-source/arianna/) · Pagina del progetto
+- [K-ernel](https://github.com/KekkoTech-Softwares/K-ernel): the kernel Arianna was born for,
   and is measured on · il kernel per cui è nato, e su cui è misurato
 - [rust-analyzer](https://rust-analyzer.github.io): what its answers are compared with ·
   il termine di paragone delle sue risposte
