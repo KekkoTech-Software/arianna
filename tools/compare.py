@@ -4,7 +4,7 @@
 #
 # compare.py — how right Arianna is, taking xref (that is, rust-analyzer) for the truth.
 #
-#     ktdt list > a; xref list > b; tools/compare.py a b PROJECT
+#     ari list > a; xref list > b; tools/compare.py a b PROJECT
 import re
 import sys
 from collections import Counter

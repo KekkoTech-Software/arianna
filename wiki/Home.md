@@ -1,7 +1,7 @@
 # Arianna
 
 KekkoTech Dependency Tracer: which file, and which function, uses what.
-The command is `ktdt`.
+The command is `ari`.
 
 - [Usage](Usage.md): the commands, with examples
 - [How it works](How-it-works.md): from text to answers, and what it does not see

@@ -89,13 +89,17 @@ pub fn is_read(path: &str) -> bool {
     Lang::of(path).is_some() || path.rsplit('/').next() == Some("Cargo.toml")
 }
 
-/// The name of the crate in a Cargo.toml, as the code writes it.
+/// The name of the crate in a Cargo.toml, as the code writes it: that of the library or,
+/// if it has none of its own, that of the package.
 fn crate_name(manifest: &str) -> Option<String> {
-    let mut lines = manifest.lines().map(str::trim).skip_while(|l| *l != "[package]").skip(1);
-    let line = lines.by_ref().take_while(|l| !l.starts_with('[')).find(|l| {
-        l.strip_prefix("name").is_some_and(|rest| rest.trim_start().starts_with('='))
-    })?;
-    Some(line.split('"').nth(1)?.replace('-', "_"))
+    let name_in = |section: &str| {
+        let lines = manifest.lines().map(str::trim).skip_while(|l| *l != section).skip(1);
+        let line = lines.take_while(|l| !l.starts_with('[')).find(|l| {
+            l.strip_prefix("name").is_some_and(|rest| rest.trim_start().starts_with('='))
+        })?;
+        Some(line.split('"').nth(1)?.replace('-', "_"))
+    };
+    name_in("[lib]").or_else(|| name_in("[package]"))
 }
 
 /// Languages that can call each other by name.

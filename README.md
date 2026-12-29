@@ -3,8 +3,8 @@
 **KekkoTech Dependency Tracer**: which file, and which function, uses what.
 Quale file, e quale funzione, usa cosa.
 
-The command is `ktdt`. The name is from the thread that Ariadne gave to Theseus, to find
-his way in the labyrinth. · Il comando è `ktdt`. Il nome viene dal filo che Arianna diede
+The command is `ari`. The name is from the thread that Ariadne gave to Theseus, to find
+his way in the labyrinth. · Il comando è `ari`. Il nome viene dal filo che Arianna diede
 a Teseo, per orientarsi nel labirinto.
 
 **[English](#english) · [Italiano](#italiano)**
@@ -21,11 +21,11 @@ Languages: **C, C++, Rust, Java, Python, TypeScript, JavaScript**, and the assem
 and linker scripts around them.
 
 ```
-$ ktdt who syscall::pause
+$ ari who syscall::pause
 kernel::syscall::pause  kernel/syscall.rs:45
   kernel::syscall::dispatch  kernel/syscall.rs:27,33
 
-$ ktdt files kernel/elf.rs
+$ ari files kernel/elf.rs
 kernel/elf.rs
   uses arch/aarch64/mod.rs: arch::aarch64::ELF_MACHINE
   uses arch/x86_64/mod.rs: arch::x86_64::ELF_MACHINE
@@ -36,10 +36,10 @@ kernel/elf.rs
 
 | Command | Answer |
 |---|---|
-| `ktdt files [FILE]` | what each file (or this one) uses, and who uses it |
-| `ktdt who NAME` | where it is defined, and who uses it |
-| `ktdt calls NAME` | what it uses |
-| `ktdt list` | every use, one per line, separated by tabs, for other tools |
+| `ari files [FILE]` | what each file (or this one) uses, and who uses it |
+| `ari who NAME` | where it is defined, and who uses it |
+| `ari calls NAME` | what it uses |
+| `ari list` | every use, one per line, separated by tabs, for other tools |
 
 The project is the folder with `.git` around the current one; `-C DIR` picks another.
 
@@ -85,10 +85,10 @@ linker script che ci stanno intorno.
 
 | Comando | Risposta |
 |---|---|
-| `ktdt files [FILE]` | cosa usa ogni file (o questo), e chi lo usa |
-| `ktdt who NOME` | dove è definito, e chi lo usa |
-| `ktdt calls NOME` | cosa usa |
-| `ktdt list` | ogni uso, uno per riga, separato da tabulazioni, per altri strumenti |
+| `ari files [FILE]` | cosa usa ogni file (o questo), e chi lo usa |
+| `ari who NOME` | dove è definito, e chi lo usa |
+| `ari calls NOME` | cosa usa |
+| `ari list` | ogni uso, uno per riga, separato da tabulazioni, per altri strumenti |
 
 Il progetto è la cartella con `.git` che contiene quella corrente; `-C DIR` ne sceglie
 un'altra. Si installa con `cargo install --path .` e richiede Rust 1.88 o successivo.

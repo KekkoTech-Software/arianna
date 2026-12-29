@@ -13,7 +13,7 @@ In Rust, Python and TypeScript the file is part of the name. In C, C++ and Java 
 Who uses a function, type, constant or macro, with file and lines.
 
 ```
-$ ktdt who isr_dispatch
+$ ari who isr_dispatch
 arch::x86_64::idt::isr_dispatch  arch/x86_64/idt.rs:313
   (top level)  arch/x86_64/idt.rs:85
 ```
@@ -30,7 +30,7 @@ arch::x86_64::idt::isr_dispatch  arch/x86_64/idt.rs:313
 The opposite: what a function uses.
 
 ```
-$ ktdt calls syscall::dispatch
+$ ari calls syscall::dispatch
 kernel::syscall::dispatch  kernel/syscall.rs:21
   arch::aarch64::timer::ticks  kernel/syscall.rs:30
   arch::x86_64::pit::ticks  kernel/syscall.rs:30
@@ -51,7 +51,7 @@ Every use, one per line, separated by tabs: who, file, line, what, its file, `?`
 For example, the ten most used functions:
 
 ```
-ktdt list | cut -f4 | sort | uniq -c | sort -rn | head
+ari list | cut -f4 | sort | uniq -c | sort -rn | head
 ```
 
 ## What is read

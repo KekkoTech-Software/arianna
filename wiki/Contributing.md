@@ -16,12 +16,12 @@ cargo check --lib --target x86_64-unknown-none   # the library needs no system
 
 `tools/xref.rs` answers the same questions for Rust projects without Cargo, by asking
 rust-analyzer. It is slower and does one language, but it knows the types. From the
-project to measure, with `ktdt` and `tools` being where this repository is:
+project to measure, with `ari` and `tools` being where this repository is:
 
 ```
 rustup component add rust-analyzer rust-src
 rustc --edition 2024 -O -o xref tools/xref.rs
-ktdt list > a
+ari list > a
 xref list > b
 python3 tools/compare.py a b . -v
 ```

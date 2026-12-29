@@ -3,5 +3,5 @@
 version = 4
 
 [[package]]
-name = "arianna"
+name = "kts-arianna"
 version = "0.1.0"

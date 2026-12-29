@@ -12,10 +12,10 @@ use std::{env, fs};
 const USAGE: &str = "\
 Arianna - KekkoTech Dependency Tracer
 
-usage: ktdt [-C DIR] files [FILE]   what each file (or this one) uses, and who uses it
-       ktdt [-C DIR] who NAME       where NAME is defined, and who uses it
-       ktdt [-C DIR] calls NAME     what NAME uses
-       ktdt [-C DIR] list           every use, one per line, separated by tabs
+usage: ari [-C DIR] files [FILE]   what each file (or this one) uses, and who uses it
+       ari [-C DIR] who NAME       where NAME is defined, and who uses it
+       ari [-C DIR] calls NAME     what NAME uses
+       ari [-C DIR] list           every use, one per line, separated by tabs
 
 DIR is the root of the project; without it, the folder with .git around this one.
 NAME is a function, type, constant or macro: with, Lock::with, Lock.with";
@@ -29,7 +29,7 @@ const MAX_SIZE: u64 = 2 << 20;
 fn collect(root: &Path, folder: &Path, files: &mut Vec<(String, String)>) {
     let entries = match fs::read_dir(folder) {
         Ok(entries) => entries,
-        Err(error) => return eprintln!("ktdt: {}: {error}", folder.display()),
+        Err(error) => return eprintln!("ari: {}: {error}", folder.display()),
     };
     for entry in entries.flatten() {
         let path = entry.path();
@@ -40,12 +40,12 @@ fn collect(root: &Path, folder: &Path, files: &mut Vec<(String, String)>) {
             collect(root, &path, files);
         } else if kind.is_file() && is_read(&name) {
             if entry.metadata().is_ok_and(|m| m.len() > MAX_SIZE) {
-                eprintln!("ktdt: {}: too big, skipped", path.display());
+                eprintln!("ari: {}: too big, skipped", path.display());
                 continue;
             }
             match fs::read(&path) {
                 Ok(bytes) => files.push((from_root(root, &path), String::from_utf8_lossy(&bytes).into_owned())),
-                Err(error) => eprintln!("ktdt: {}: {error}", path.display()),
+                Err(error) => eprintln!("ari: {}: {error}", path.display()),
             }
         }
     }
@@ -88,7 +88,7 @@ fn run(args: &[String]) -> Result<String, String> {
             Some(project.uses().into_iter().map(line).collect())
         }
     };
-    answer.ok_or_else(|| format!("ktdt: {}: not found", args.last().unwrap_or(&"")))
+    answer.ok_or_else(|| format!("ari: {}: not found", args.last().unwrap_or(&"")))
 }
 
 fn main() -> ExitCode {

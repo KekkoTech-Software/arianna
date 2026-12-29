@@ -66,9 +66,13 @@ fn rust_crates() {
         ("a/Cargo.toml", "[package]\nversion = \"1.0.0\"\nname = \"my-lib\"\n[[bin]]\nname = \"no\"\n"),
         ("a/src/lib.rs", "pub mod disk;\n"),
         ("a/src/disk.rs", "pub fn read() {}\n"),
+        ("c/Cargo.toml", "[package]\nname = \"long-name\"\n\n[lib]\nname = \"short\"\n"),
+        ("c/src/lib.rs", "pub fn go() {}\n"),
+        ("b/src/other.rs", "use short::go;\nfn f() {\n    go();\n}\n"),
         ("b/src/main.rs", "use my_lib::disk::read;\nfn main() {\n    read();\n    my_lib::disk::read();\n}\nmod other { fn read() {} }\n"),
     ]);
     who(&project, "disk::read", "a::src::disk::read  a/src/disk.rs:1\n  b::src::main  b/src/main.rs:3,4\n");
+    who(&project, "go", "c::src::go  c/src/lib.rs:1\n  b::src::other::f  b/src/other.rs:3\n");
 }
 
 #[test]

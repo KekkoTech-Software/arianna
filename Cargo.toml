@@ -1,14 +1,22 @@
 [package]
-name = "arianna"
+name = "kts-arianna"
 version = "0.1.0"
 edition = "2024"
 rust-version = "1.88"
 license = "GPL-2.0-only"
-description = "KekkoTech Dependency Tracer: which file, and which function, uses what"
+description = "Arianna, the KekkoTech Dependency Tracer: which file, and which function, uses what"
+homepage = "https://softwares.kekkotech.com/open-source/arianna/"
+repository = "https://github.com/KekkoTech-Softwares/arianna"
+readme = "README.md"
+keywords = ["dependencies", "callgraph", "cross-reference", "analysis", "cli"]
+categories = ["command-line-utilities", "development-tools"]
+include = ["/src", "/tests", "/README.md", "/LICENSE"]
 
-# KDE has a program called arianna: the command has another name.
+[lib]
+name = "arianna"
+
 [[bin]]
-name = "ktdt"
+name = "ari"
 path = "src/main.rs"
 
 # No dependencies: the library also has to build where there is only `alloc`.
