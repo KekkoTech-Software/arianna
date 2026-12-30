@@ -19,4 +19,4 @@ use it, and from there to those that use them.
 - **Arianna** is the project.
 - **`ari`** is the command, short because it is typed often. It is not `arianna` because
   KDE already has a program with that name, an e-book reader.
-- **`kts-arianna`** is the package: `kts` stands for KekkoTech Softwares.
+- **`kts-arianna`** is the package: `kts` stands for KekkoTech Software.

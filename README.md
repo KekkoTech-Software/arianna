@@ -54,7 +54,7 @@ The command is `ari`. From the source: `cargo install --path .`
 | System | State |
 |---|---|
 | macOS, Linux, Windows | the tests run on all three at every change |
-| [K-ernel](https://github.com/KekkoTech-Softwares/K-ernel) | the library compiles for it; the command waits for programs to be able to open files |
+| [K-ernel](https://github.com/KekkoTech-Software/K-ernel) | the library compiles for it; the command waits for programs to be able to open files |
 
 ### How far to trust it
 
@@ -76,7 +76,7 @@ use it, and from there to those that use them.
 - **Arianna** is the project.
 - **`ari`** is the command, short because it is typed often. It is not `arianna` because
   KDE already has a program with that name, an e-book reader.
-- **`kts-arianna`** is the package: `kts` stands for KekkoTech Softwares.
+- **`kts-arianna`** is the package: `kts` stands for KekkoTech Software.
 
 ### License
 
@@ -124,7 +124,7 @@ la usano, e da lì a quelle che usano loro.
 - **Arianna** è il progetto.
 - **`ari`** è il comando, corto perché si scrive spesso. Non è `arianna` perché KDE ha già
   un programma con quel nome, un lettore di ebook.
-- **`kts-arianna`** è il pacchetto: `kts` sta per KekkoTech Softwares.
+- **`kts-arianna`** è il pacchetto: `kts` sta per KekkoTech Software.
 
 **Licenza:** [GPL-2.0-only](LICENSE).
 
@@ -132,13 +132,13 @@ la usano, e da lì a quelle che usano loro.
 
 ## References · Riferimenti
 
-- [Project page](https://softwares.kekkotech.com/open-source/arianna/) · Pagina del progetto
+- [Project page](https://software.kekkotech.com/open-source/arianna/) · Pagina del progetto
 - [kts-arianna](https://crates.io/crates/kts-arianna) on crates.io · su crates.io
-- [K-ernel](https://github.com/KekkoTech-Softwares/K-ernel): the kernel Arianna was born for,
+- [K-ernel](https://github.com/KekkoTech-Software/K-ernel): the kernel Arianna was born for,
   and is measured on · il kernel per cui è nato, e su cui è misurato
 - [rust-analyzer](https://rust-analyzer.github.io): what its answers are compared with ·
   il termine di paragone delle sue risposte
 - [SCIP](https://github.com/scip-code/scip): the format of the index that the comparison reads ·
   il formato dell'indice letto dal confronto
 
-Copyright &copy; 2026 KekkoTech Softwares.
+Copyright &copy; 2026 KekkoTech Software.

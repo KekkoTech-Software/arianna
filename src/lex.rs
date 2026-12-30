@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: GPL-2.0-only
-// Copyright (c) 2026 KekkoTech Softwares
+// Copyright (c) 2026 KekkoTech Software
 //
 // lex.rs — source code into tokens, for all the languages. Comments go away; the code
 // inside f-strings and template literals stays.

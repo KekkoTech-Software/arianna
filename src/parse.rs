@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: GPL-2.0-only
-// Copyright (c) 2026 KekkoTech Softwares
+// Copyright (c) 2026 KekkoTech Software
 //
 // parse.rs — what one file defines, imports and mentions. Not a parser of six
 // languages: it recognises definitions by their shape, and takes every other name for
